@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "爱心粒子\\x64\\Debug\\maian.obj",
+            "outputs": [
+                "爱心粒子\\x64\\Debug\\maian.cpp.obj.dt.module.json",
+                "爱心粒子\\x64\\Debug\\maian.cpp.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
