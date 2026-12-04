@@ -1,1 +1,10 @@
+# VS 编译产物
+x64/
+Debug/
+Release/
+packages/
 .vs/
+
+# 本地用户配置
+*.vcxproj.user
+*.suo
